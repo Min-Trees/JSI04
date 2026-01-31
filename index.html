@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Giáo trình Firebase + API + Xây dựng Chatbot bằng JavaScript">
+    <title>Firebase + API + Chatbot - Giáo trình</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span class="hamburger"></span>
+            </button>
+            <h1 class="header-title">Firebase + API + Chatbot</h1>
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <span class="theme-icon theme-icon-dark">🌙</span>
+                    <span class="theme-icon theme-icon-light">☀️</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+        <nav class="sidebar-nav">
+            <div class="nav-section">
+                <h3 class="nav-section-title">Buổi 0: Kiến thức nền tảng</h3>
+                <ul class="nav-list">
+                    <li><a href="#js-foundation" class="nav-link">JavaScript ES6+</a></li>
+                    <li><a href="#js-async" class="nav-link">Async/Await & Promise</a></li>
+                    <li><a href="#js-modules" class="nav-link">ES6 Modules</a></li>
+                    <li><a href="#js-json" class="nav-link">JSON & Object</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-section">
+                <h3 class="nav-section-title">Buổi 1: Firebase</h3>
+                <ul class="nav-list">
+                    <li><a href="#firebase-intro" class="nav-link">Giới thiệu Firebase</a></li>
+                    <li><a href="#firebase-auth" class="nav-link">Authentication</a></li>
+                    <li><a href="#firebase-firestore" class="nav-link">Cloud Firestore</a></li>
+                    <li><a href="#firebase-storage" class="nav-link">Storage</a></li>
+                    <li><a href="#firebase-security" class="nav-link">Security Rules</a></li>
+                    <li><a href="#firebase-hosting" class="nav-link">Hosting</a></li>
+                    <li><a href="#firebase-practice" class="nav-link">Bài tập: Todo App</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-section">
+                <h3 class="nav-section-title">Buổi 2: API</h3>
+                <ul class="nav-list">
+                    <li><a href="#api-basics" class="nav-link">Kiến thức API cơ bản</a></li>
+                    <li><a href="#api-fetch" class="nav-link">Call API với JavaScript</a></li>
+                    <li><a href="#api-error-handling" class="nav-link">Xử lý lỗi API</a></li>
+                    <li><a href="#api-realworld" class="nav-link">API thực tế</a></li>
+                    <li><a href="#api-practice" class="nav-link">Bài tập: Weather App</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-section">
+                <h3 class="nav-section-title">Buổi 3: Chatbot</h3>
+                <ul class="nav-list">
+                    <li><a href="#gemini-intro" class="nav-link">Giới thiệu Gemini API</a></li>
+                    <li><a href="#chatbot-ui" class="nav-link">Thiết kế UI Chatbot</a></li>
+                    <li><a href="#chatbot-integration" class="nav-link">Tích hợp Firebase</a></li>
+                    <li><a href="#chatbot-streaming" class="nav-link">Streaming Response</a></li>
+                    <li><a href="#final-project" class="nav-link">Dự án hoàn chỉnh</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-section">
+                <h3 class="nav-section-title">Buổi 4: CRUD & Data Management</h3>
+                <ul class="nav-list">
+                    <li><a href="#crud-overview" class="nav-link">Tổng quan CRUD</a></li>
+                    <li><a href="#crud-create" class="nav-link">Create - Thêm dữ liệu</a></li>
+                    <li><a href="#crud-read" class="nav-link">Read - Đọc & Hiển thị</a></li>
+                    <li><a href="#crud-update" class="nav-link">Update - Cập nhật</a></li>
+                    <li><a href="#crud-delete" class="nav-link">Delete - Xóa dữ liệu</a></li>
+                    <li><a href="#data-filter" class="nav-link">Filter - Lọc dữ liệu</a></li>
+                    <li><a href="#data-sort" class="nav-link">Sort - Sắp xếp</a></li>
+                    <li><a href="#data-search" class="nav-link">Search - Tìm kiếm</a></li>
+                    <li><a href="#data-pagination" class="nav-link">Pagination - Phân trang</a></li>
+                    <li><a href="#crud-practice" class="nav-link">Bài tập: Product Manager</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-section">
+                <h3 class="nav-section-title">Bonus: Debug & Best Practices</h3>
+                <ul class="nav-list">
+                    <li><a href="#debug-common-errors" class="nav-link">Lỗi thường gặp</a></li>
+                    <li><a href="#debug-tools" class="nav-link">DevTools & Debug</a></li>
+                    <li><a href="#best-practices" class="nav-link">Best Practices</a></li>
+                    <li><a href="#performance" class="nav-link">Performance Tips</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-section">
+                <h3 class="nav-section-title">Bonus: Git & GitHub</h3>
+                <ul class="nav-list">
+                    <li><a href="#git-intro" class="nav-link">Giới thiệu Git</a></li>
+                    <li><a href="#git-install" class="nav-link">Cài đặt Git</a></li>
+                    <li><a href="#git-commands" class="nav-link">Các lệnh cơ bản</a></li>
+                    <li><a href="#github-repo" class="nav-link">Tạo Repository</a></li>
+                    <li><a href="#github-push" class="nav-link">Push Code lên GitHub</a></li>
+                    <li><a href="#github-clone" class="nav-link">Clone & Pull Code</a></li>
+                    <li><a href="#github-pages" class="nav-link">Deploy GitHub Pages</a></li>
+                </ul>
+            </div>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="mainContent">
+        <!-- Content will be dynamically loaded here -->
+    </main>
+
+    <!-- Overlay for mobile sidebar -->
+    <div class="overlay" id="overlay"></div>
+
+    <script src="js/diagrams.js"></script>
+    <script src="js/content-crud.js"></script>
+    <script src="js/content.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

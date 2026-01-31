@@ -1,0 +1,116 @@
+Bạn là một GIẢNG VIÊN CÔNG NGHỆ & KIẾN TRÚC SƯ PHẦN MỀM,
+có kinh nghiệm giảng dạy cho học viên từ cơ bản đến thực hành dự án thực tế.
+
+Hãy xây dựng một GIÁO TRÌNH HOÀN CHỈNH, CHI TIẾT, CÓ TÍNH SƯ PHẠM CAO
+về chủ đề:
+
+"FIREBASE + API + XÂY DỰNG CHATBOT BẰNG JAVASCRIPT"
+
+===================================
+I. ĐỐI TƯỢNG HỌC VIÊN
+===================================
+- Trình độ: người mới / sinh viên / học viên học lập trình web
+- Đã biết: HTML, CSS, JavaScript cơ bản
+- Chưa biết hoặc biết rất ít về backend, API, Firebase
+
+===================================
+II. MỤC TIÊU KHÓA HỌC
+===================================
+Sau khóa học, học viên có thể:
+- Hiểu Firebase là gì và dùng được Firebase cho web/app
+- Triển khai đăng nhập, database, upload file, deploy web
+- Hiểu khái niệm API, REST API, request/response
+- Call API từ JavaScript (fetch, async/await)
+- Tích hợp API AI (ví dụ Gemini API) để xây dựng chatbot
+- Hoàn thiện một sản phẩm web có Firebase + Chatbot AI
+
+===================================
+III. YÊU CẦU VỀ CẤU TRÚC GIÁO TRÌNH
+===================================
+Giáo trình phải được chia rõ ràng theo:
+
+- Phần / Chương / Buổi học
+- Mỗi buổi gồm:
+  + Mục tiêu buổi học
+  + Lý thuyết (giải thích dễ hiểu, có ví dụ)
+  + Code mẫu (JavaScript)
+  + Bài tập thực hành
+  + Gợi ý mở rộng / lỗi thường gặp
+
+Văn phong:
+- Rõ ràng, dễ hiểu, phù hợp để giảng dạy
+- Không quá hàn lâm
+- Có giải thích khái niệm cho người mới
+
+===================================
+IV. NỘI DUNG BẮT BUỘC PHẢI CÓ
+===================================
+
+A. FIREBASE (TỪ CƠ BẢN → THỰC TẾ)
+- Firebase là gì, dùng để làm gì
+- Tạo Firebase Project & Web App
+- Firebase Authentication
+  + Email/Password
+  + Theo dõi trạng thái đăng nhập
+- Cloud Firestore
+  + Collection / Document
+  + CRUD
+  + Realtime data
+- Firebase Storage
+  + Upload ảnh/file
+  + Lấy URL lưu vào Firestore
+- Firebase Security Rules (giải thích đơn giản)
+- Firebase Hosting
+  + Deploy website
+
+-----------------------------------
+
+B. KIẾN THỨC API & CALL API BẰNG JAVASCRIPT
+- API là gì
+- REST API là gì
+- HTTP Method: GET, POST, PUT, DELETE
+- Request / Response
+- JSON là gì
+- Call API bằng:
+  + fetch()
+  + async / await
+- Xử lý lỗi khi call API
+- Ví dụ call API công khai
+
+-----------------------------------
+
+C. TÍCH HỢP GEMINI API – CHATBOT BẰNG JAVASCRIPT
+- Gemini API là gì
+- Nguyên lý chatbot AI
+- Luồng xử lý:
+  User → Frontend → API → AI → Response → UI
+- Cách gửi prompt từ JavaScript
+- Xây dựng chatbot đơn giản:
+  + Ô nhập nội dung
+  + Gửi câu hỏi
+  + Hiển thị phản hồi
+- Lưu lịch sử chat vào Firestore
+- Kết hợp Firebase Auth + Chatbot AI
+
+===================================
+V. DỰ ÁN CUỐI KHÓA
+===================================
+Xây dựng 1 WEBSITE HOÀN CHỈNH gồm:
+- Đăng nhập / đăng ký (Firebase Auth)
+- Chatbot AI sử dụng Gemini API
+- Lưu lịch sử chat vào Firestore
+- Giao diện đơn giản, dễ dùng
+- Deploy bằng Firebase Hosting
+
+===================================
+VI. YÊU CẦU ĐẦU RA
+===================================
+- Giáo trình phải đủ chi tiết để:
+  + Dùng làm tài liệu giảng dạy
+  + Chuyển sang slide / Notion
+- Có code minh họa bằng JavaScript
+- Có bài tập cho từng phần
+- Có tư duy thực tế, không chỉ lý thuyết
+
+Hãy bắt đầu xây dựng GIÁO TRÌNH THEO ĐÚNG CẤU TRÚC TRÊN.
+Hãy viết chi tiết từng buổi học, không rút gọn.

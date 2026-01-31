@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Debug Test</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        button { 
+            display: block; 
+            margin: 10px 0; 
+            padding: 10px 20px; 
+            cursor: pointer;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        button:hover { background: #1e40af; }
+        #output { 
+            margin-top: 20px; 
+            padding: 20px; 
+            border: 1px solid #ddd; 
+            min-height: 200px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Debug Navigation Test</h1>
+    
+    <button onclick="testLesson('lesson1')">Test Buổi 1</button>
+    <button onclick="testLesson('lesson2')">Test Buổi 2</button>
+    <button onclick="testLesson('lesson3')">Test Buổi 3</button>
+    
+    <div id="output"></div>
+
+    <script src="js/content.js"></script>
+    <script>
+        function testLesson(lessonKey) {
+            console.log('=== Testing:', lessonKey, '===');
+            console.log('window.renderLesson exists?', typeof window.renderLesson);
+            console.log('window.lessons exists?', typeof window.lessons);
+            console.log('Available lessons:', window.lessons ? Object.keys(window.lessons) : 'NONE');
+            console.log('Lesson data:', window.lessons ? window.lessons[lessonKey] : 'NONE');
+            
+            const output = document.getElementById('output');
+            
+            if (typeof window.renderLesson === 'function') {
+                if (window.lessons && window.lessons[lessonKey]) {
+                    output.innerHTML = '<p style="color: green;">✓ Calling renderLesson(' + lessonKey + ')...</p>';
+                    window.renderLesson(lessonKey);
+                } else {
+                    output.innerHTML = '<p style="color: red;">✗ Lesson "' + lessonKey + '" not found!</p>';
+                }
+            } else {
+                output.innerHTML = '<p style="color: red;">✗ renderLesson function not found!</p>';
+            }
+        }
+        
+        // Auto test on load
+        window.addEventListener('DOMContentLoaded', () => {
+            setTimeout(() => {
+                console.log('Auto-testing after page load...');
+                testLesson('lesson1');
+            }, 500);
+        });
+    </script>
+</body>
+</html>
